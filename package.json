@@ -19,7 +19,7 @@
     "sdk",
     "mobile"
   ],
-  "author": "MiraWells",
+  "author": "N42",
   "license": "MIT",
   "dependencies": {
     "ethers": "^6.9.0",

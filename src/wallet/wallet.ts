@@ -2,7 +2,7 @@
  * Wallet management (non-custodial)
  * Note: In production, private keys should be stored in secure storage (Keychain/Keystore)
  * 
- * Copyright (c) 2024 MiraWells
+ * Copyright (c) 2024 N42
  * Licensed under the MIT License
  */
 

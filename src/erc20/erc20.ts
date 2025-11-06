@@ -1,7 +1,7 @@
 /**
  * ERC-20 Token Interface
  * 
- * Copyright (c) 2024 MiraWells
+ * Copyright (c) 2024 N42
  * Licensed under the MIT License
  */
 

@@ -1,7 +1,7 @@
 /**
  * TokenAmount utility for converting between human-readable and minimum units
  * 
- * Copyright (c) 2024 MiraWells
+ * Copyright (c) 2024 N42
  * Licensed under the MIT License
  */
 

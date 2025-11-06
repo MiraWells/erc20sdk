@@ -1,7 +1,7 @@
 /**
  * RPC Client for N42 blockchain
  * 
- * Copyright (c) 2024 MiraWells
+ * Copyright (c) 2024 N42
  * Licensed under the MIT License
  */
 

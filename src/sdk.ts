@@ -1,7 +1,7 @@
 /**
  * N42 SDK Main Class
  * 
- * Copyright (c) 2024 MiraWells
+ * Copyright (c) 2024 N42
  * Licensed under the MIT License
  */
 
