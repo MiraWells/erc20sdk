@@ -1,5 +1,8 @@
 /**
  * N42 SDK Type Definitions
+ * 
+ * Copyright (c) 2024 MiraWells
+ * Licensed under the MIT License
  */
 
 export interface N42Config {

@@ -1,5 +1,8 @@
 /**
  * Gas utility functions
+ * 
+ * Copyright (c) 2024 MiraWells
+ * Licensed under the MIT License
  */
 
 export class Gwei {

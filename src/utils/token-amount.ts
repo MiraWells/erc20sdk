@@ -1,5 +1,8 @@
 /**
  * TokenAmount utility for converting between human-readable and minimum units
+ * 
+ * Copyright (c) 2024 MiraWells
+ * Licensed under the MIT License
  */
 
 import { TokenAmount } from '../types';

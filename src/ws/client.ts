@@ -1,5 +1,8 @@
 /**
  * WebSocket Client for event subscriptions
+ * 
+ * Copyright (c) 2024 MiraWells
+ * Licensed under the MIT License
  */
 
 import WebSocket from 'ws';

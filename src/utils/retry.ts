@@ -1,5 +1,8 @@
 /**
  * Retry utility with exponential backoff
+ * 
+ * Copyright (c) 2024 MiraWells
+ * Licensed under the MIT License
  */
 
 import { RetryConfig } from '../types';

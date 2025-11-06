@@ -1,5 +1,8 @@
 /**
  * N42 SDK Error Types
+ * 
+ * Copyright (c) 2024 MiraWells
+ * Licensed under the MIT License
  */
 
 export class N42Error extends Error {

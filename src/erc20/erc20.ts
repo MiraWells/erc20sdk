@@ -1,5 +1,8 @@
 /**
  * ERC-20 Token Interface
+ * 
+ * Copyright (c) 2024 MiraWells
+ * Licensed under the MIT License
  */
 
 import { ethers } from 'ethers';

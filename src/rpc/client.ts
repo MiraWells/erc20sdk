@@ -1,5 +1,8 @@
 /**
  * RPC Client for N42 blockchain
+ * 
+ * Copyright (c) 2024 MiraWells
+ * Licensed under the MIT License
  */
 
 import { ethers } from 'ethers';

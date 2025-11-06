@@ -1,5 +1,8 @@
 /**
  * N42 SDK Main Class
+ * 
+ * Copyright (c) 2024 MiraWells
+ * Licensed under the MIT License
  */
 
 import { N42Config, TransactionReceipt } from './types';

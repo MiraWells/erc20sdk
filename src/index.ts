@@ -1,5 +1,8 @@
 /**
  * N42 Mobile SDK - Main Entry Point
+ * 
+ * Copyright (c) 2024 MiraWells
+ * Licensed under the MIT License
  */
 
 export { N42SDK } from './sdk';
